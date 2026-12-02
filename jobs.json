@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:57:41.827Z",
+  "generatedAt": "2026-12-02T08:34:47.919Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
@@ -7,28 +7,28 @@
   "regions": {
     "United States": [
       {
-        "title": "SAP Security Administrator",
-        "company": "C5T Corporation",
-        "location": "O Fallon, Saint Clair County",
-        "posted": "Nov 30, 2026",
-        "pay": "$98,431/yr",
-        "url": "https://www.adzuna.com/land/ad/5983524051?se=vBad0Rnt8RG67qCXc8F-Mw&utm_medium=api&utm_source=2df33c66&v=5393A27F65A09F4BD6267D12C214B7A9E2984878"
+        "title": "SAP Security Developer",
+        "company": "American IT Systems",
+        "location": "Washington, Washington, D.C.",
+        "posted": "Dec 1, 2026",
+        "pay": "$145,600 – $166,400/yr",
+        "url": "https://www.adzuna.com/details/5985663780?utm_medium=api&utm_source=2df33c66"
       },
       {
-        "title": "USA_Technical Lead",
-        "company": "Varite, Inc",
-        "location": "Somerville, Somerset County",
-        "posted": "Nov 30, 2026",
-        "pay": "$115,877/yr",
-        "url": "https://www.adzuna.com/land/ad/5983516984?se=vBad0Rnt8RG67qCXc8F-Mw&utm_medium=api&utm_source=2df33c66&v=190759A8FD30CA0DEC24C0FA96E8040A816C61C9"
+        "title": "SAP HANA Security Lead",
+        "company": "Black Rock Groups",
+        "location": "Washington, Washington, D.C.",
+        "posted": "Dec 1, 2026",
+        "pay": "$122,524/yr",
+        "url": "https://www.adzuna.com/details/5985663660?utm_medium=api&utm_source=2df33c66"
       },
       {
-        "title": ": Information Technology_USA - USA_Technical Lead",
-        "company": "Q1 Technologies, Inc",
-        "location": "Aurora, Kane County",
-        "posted": "Nov 30, 2026",
-        "pay": "$112,515/yr",
-        "url": "https://www.adzuna.com/land/ad/5983515072?se=6m350Rnt8RGlprGvHeWHMQ&utm_medium=api&utm_source=2df33c66&v=F1DED5780D5DC54A8A7132233172E75A468E05BE"
+        "title": "SAP SECURITY GRC",
+        "company": "Shrive Technologies LLC",
+        "location": "Texas, US",
+        "posted": "Dec 1, 2026",
+        "pay": "$120,640/yr",
+        "url": "https://www.adzuna.com/details/5985661277?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "SAP Security Engineer, Ford Energy",
@@ -36,15 +36,15 @@
         "location": "Dearborn, Wayne County",
         "posted": "Nov 28, 2026",
         "pay": "$110,795/yr",
-        "url": "https://www.adzuna.com/details/5981814991?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.com/land/ad/5981814991?se=ztgWOivu8RGRPekY9WNoyQ&utm_medium=api&utm_source=2df33c66&v=58B0E21EB235A1F53C92537274328B10DF546CAB"
       },
       {
-        "title": "Senior Lead, SAP Security, GRC & Compliance- PVH Corp.",
-        "company": "PVH",
-        "location": "Bridgewater, Somerset County",
-        "posted": "Nov 26, 2026",
-        "pay": "$162,120/yr",
-        "url": "https://www.adzuna.com/details/5979975874?utm_medium=api&utm_source=2df33c66"
+        "title": "SAP Security Engineer, Ford Energy",
+        "company": "Ford Motor",
+        "location": "Dearborn, Wayne County",
+        "posted": "Nov 27, 2026",
+        "pay": "$99,100 – $166,200/yr",
+        "url": "https://www.adzuna.com/details/5980815069?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "SAP SECURITY GRC",
@@ -55,20 +55,20 @@
         "url": "https://www.adzuna.com/details/5979037830?utm_medium=api&utm_source=2df33c66"
       },
       {
+        "title": "Package Specialist-SAP GRC",
+        "company": "IBM",
+        "location": "SoMa, San Francisco",
+        "posted": "Nov 21, 2026",
+        "pay": "$107,513/yr",
+        "url": "https://www.adzuna.com/land/ad/5974057690?se=9onAOSvu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=2df33c66&v=1FCB11D3A87721C428C6761E32836AE7C587F001"
+      },
+      {
         "title": "SAP Security Administrator II",
         "company": "ROC",
         "location": "Santa Clara, Lane County",
         "posted": "Nov 15, 2026",
         "pay": "$96,523 – $120,654/yr",
         "url": "https://www.adzuna.com/details/5966695348?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP Process Control / Risk Manager - DoD Secret Clearance",
-        "company": "VETS",
-        "location": "Scott Air Force Base, Saint Clair County",
-        "posted": "Nov 12, 2026",
-        "pay": "$110,287/yr",
-        "url": "https://www.adzuna.com/details/5962845819?utm_medium=api&utm_source=2df33c66"
       }
     ],
     "United Kingdom": [
@@ -79,6 +79,14 @@
         "posted": "Nov 27, 2026",
         "pay": "$49,070 – $91,130/yr",
         "url": "https://www.adzuna.co.uk/jobs/details/5980557876?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "Business Process Architect - SAP GRC Lead (Active SC Clearance)",
+        "company": "Randstad Technologies",
+        "location": "Reading, Berkshire",
+        "posted": "Nov 25, 2026",
+        "pay": "$130,000 – $143,000/yr",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978645338?se=ZpWZOivu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=2df33c66&v=8547A6D9C6EB0EF5D86C7F8158F95A6931D61D07"
       },
       {
         "title": "SAP Application Security Consultant (GRC)",
@@ -95,14 +103,6 @@
         "posted": "Nov 25, 2026",
         "pay": "$91,700 – $178,700/yr",
         "url": "https://www.adzuna.co.uk/jobs/details/5978574473?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "Business Process Architect - SAP GRC Lead (Active SC Clearance)",
-        "company": "Randstad Technologies Recruitment",
-        "location": "Englefield, Reading",
-        "posted": "Nov 25, 2026",
-        "pay": "$130,000 – $143,000/yr",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978498997?se=aEWZ0hnt8RGtEdVuvcHfTA&utm_medium=api&utm_source=2df33c66&v=A24CB28BC819265698416CA791A3D928633F4E5F"
       },
       {
         "title": "Global CoE Specialist – SAP Access Management",
@@ -139,28 +139,20 @@
     ],
     "India (Hyderabad)": [
       {
-        "title": "SAP GRC (Governance, Risk and Compliance) Consultant",
-        "company": "Kyndryl",
+        "title": "Associate Lead Consultant - SAP GRC Job",
+        "company": "YASH Technologies",
         "location": "Hyderabad, Telangana",
-        "posted": "Nov 19, 2026",
+        "posted": "Dec 1, 2026",
         "pay": "",
-        "url": "https://www.adzuna.in/details/5971230060?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.in/details/5984617348?utm_medium=api&utm_source=2df33c66"
       },
       {
-        "title": "SAP Security GRC AC - Secure AI - Manager",
-        "company": "Deloitte",
+        "title": "IT&D Analyst SAP Finance",
+        "company": "Reckitt",
         "location": "Hyderabad, Telangana",
-        "posted": "Nov 15, 2026",
+        "posted": "Dec 1, 2026",
         "pay": "",
-        "url": "https://www.adzuna.in/details/5966769287?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP Security/GRC consultant",
-        "company": "NTT America, Inc.",
-        "location": "Hyderabad, Telangana",
-        "posted": "Nov 15, 2026",
-        "pay": "",
-        "url": "https://www.adzuna.in/details/5966625191?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.in/land/ad/5984345134?se=gvQxOyvu8RGtEdVuvcHfTA&utm_medium=api&utm_source=2df33c66&v=ACD3E5B06BAE9459E11A5F4AA376BE4E9D0A8178"
       },
       {
         "title": "Segregation of Duties Lead",
@@ -179,12 +171,12 @@
         "url": "https://www.adzuna.in/details/5964198099?utm_medium=api&utm_source=2df33c66"
       },
       {
-        "title": "SAP GRC/ Security",
-        "company": "NTT America, Inc.",
+        "title": "Business Development Manager - US",
+        "company": "ToggleNow",
         "location": "Hyderabad, Telangana",
-        "posted": "Oct 21, 2026",
+        "posted": "Nov 10, 2026",
         "pay": "",
-        "url": "https://www.adzuna.in/details/5936317727?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.in/details/5960293922?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "SOX ITGC Controls & SOX Key Reports",
@@ -201,6 +193,14 @@
         "posted": "Oct 17, 2026",
         "pay": "",
         "url": "https://www.adzuna.in/details/5931827767?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "SOX ITGC Controls & SOX Key Reports",
+        "company": "Amgen",
+        "location": "Hyderabad, Telangana",
+        "posted": "Oct 16, 2026",
+        "pay": "",
+        "url": "https://www.adzuna.in/details/5930884333?utm_medium=api&utm_source=2df33c66"
       }
     ],
     "Remote / Global": [
@@ -219,14 +219,6 @@
         "posted": "Nov 28, 2026",
         "pay": "",
         "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235"
-      },
-      {
-        "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-        "company": "Welo Data",
-        "location": "Remote",
-        "posted": "Nov 25, 2026",
-        "pay": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140"
       }
     ],
     "United Arab Emirates": [
