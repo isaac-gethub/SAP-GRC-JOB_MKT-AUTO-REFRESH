@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-02T08:34:47.919Z",
+  "generatedAt": "2026-12-03T13:10:52.288Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
   ],
   "regions": {
     "United States": [
+      {
+        "title": "SAP Security & GRC Lead",
+        "company": "MiTek",
+        "location": "Chesterfield, Saint Louis County",
+        "posted": "Dec 3, 2026",
+        "pay": "$108,194/yr",
+        "url": "https://www.adzuna.com/details/5987572432?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "SAP BTP Identity & Access (IAS) Consultant",
+        "company": "Stellent IT LLC",
+        "location": "US",
+        "posted": "Dec 2, 2026",
+        "pay": "$85,781/yr",
+        "url": "https://www.adzuna.com/details/5987222040?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "SAP S4 Security and Audit Lead",
+        "company": "Insight Global",
+        "location": "Englewood Cliffs, Bergen County",
+        "posted": "Dec 2, 2026",
+        "pay": "$95,296/yr",
+        "url": "https://www.adzuna.com/land/ad/5986300017?se=JO3N9Rrv8RGaGvP5lHOr5Q&utm_medium=api&utm_source=2df33c66&v=75AFD7CEBE7C8ED7B7368F3D0F20DF1E833DDB7D"
+      },
       {
         "title": "SAP Security Developer",
         "company": "American IT Systems",
@@ -36,7 +60,7 @@
         "location": "Dearborn, Wayne County",
         "posted": "Nov 28, 2026",
         "pay": "$110,795/yr",
-        "url": "https://www.adzuna.com/land/ad/5981814991?se=ztgWOivu8RGRPekY9WNoyQ&utm_medium=api&utm_source=2df33c66&v=58B0E21EB235A1F53C92537274328B10DF546CAB"
+        "url": "https://www.adzuna.com/land/ad/5981814991?se=MPO29Rrv8RGhaJhTdEd2lg&utm_medium=api&utm_source=2df33c66&v=58B0E21EB235A1F53C92537274328B10DF546CAB"
       },
       {
         "title": "SAP Security Engineer, Ford Energy",
@@ -45,30 +69,6 @@
         "posted": "Nov 27, 2026",
         "pay": "$99,100 – $166,200/yr",
         "url": "https://www.adzuna.com/details/5980815069?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP SECURITY GRC",
-        "company": "Inherent Technologies",
-        "location": "Holy, Santa Clara County",
-        "posted": "Nov 25, 2026",
-        "pay": "$120,080/yr",
-        "url": "https://www.adzuna.com/details/5979037830?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "Package Specialist-SAP GRC",
-        "company": "IBM",
-        "location": "SoMa, San Francisco",
-        "posted": "Nov 21, 2026",
-        "pay": "$107,513/yr",
-        "url": "https://www.adzuna.com/land/ad/5974057690?se=9onAOSvu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=2df33c66&v=1FCB11D3A87721C428C6761E32836AE7C587F001"
-      },
-      {
-        "title": "SAP Security Administrator II",
-        "company": "ROC",
-        "location": "Santa Clara, Lane County",
-        "posted": "Nov 15, 2026",
-        "pay": "$96,523 – $120,654/yr",
-        "url": "https://www.adzuna.com/details/5966695348?utm_medium=api&utm_source=2df33c66"
       }
     ],
     "United Kingdom": [
@@ -86,7 +86,7 @@
         "location": "Reading, Berkshire",
         "posted": "Nov 25, 2026",
         "pay": "$130,000 – $143,000/yr",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978645338?se=ZpWZOivu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=2df33c66&v=8547A6D9C6EB0EF5D86C7F8158F95A6931D61D07"
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978645338?se=2BUt9hrv8RGL3aXB4dJo_g&utm_medium=api&utm_source=2df33c66&v=8547A6D9C6EB0EF5D86C7F8158F95A6931D61D07"
       },
       {
         "title": "SAP Application Security Consultant (GRC)",
@@ -147,14 +147,6 @@
         "url": "https://www.adzuna.in/details/5984617348?utm_medium=api&utm_source=2df33c66"
       },
       {
-        "title": "IT&D Analyst SAP Finance",
-        "company": "Reckitt",
-        "location": "Hyderabad, Telangana",
-        "posted": "Dec 1, 2026",
-        "pay": "",
-        "url": "https://www.adzuna.in/land/ad/5984345134?se=gvQxOyvu8RGtEdVuvcHfTA&utm_medium=api&utm_source=2df33c66&v=ACD3E5B06BAE9459E11A5F4AA376BE4E9D0A8178"
-      },
-      {
         "title": "Segregation of Duties Lead",
         "company": "Sanofi",
         "location": "Hyderabad, Telangana",
@@ -177,6 +169,14 @@
         "posted": "Nov 10, 2026",
         "pay": "",
         "url": "https://www.adzuna.in/details/5960293922?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "Manager - SAP",
+        "company": "Costco",
+        "location": "Hyderabad, Telangana",
+        "posted": "Oct 21, 2026",
+        "pay": "",
+        "url": "https://www.adzuna.in/details/5936310063?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "SOX ITGC Controls & SOX Key Reports",
