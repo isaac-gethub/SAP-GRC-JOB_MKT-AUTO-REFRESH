@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:10:52.288Z",
+  "generatedAt": "2026-12-04T19:38:49.672Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
@@ -7,12 +7,12 @@
   "regions": {
     "United States": [
       {
-        "title": "SAP Security & GRC Lead",
-        "company": "MiTek",
-        "location": "Chesterfield, Saint Louis County",
+        "title": "SAP SECURITY GRC",
+        "company": "Mega Cloud Lab",
+        "location": "US",
         "posted": "Dec 3, 2026",
-        "pay": "$108,194/yr",
-        "url": "https://www.adzuna.com/details/5987572432?utm_medium=api&utm_source=2df33c66"
+        "pay": "$124,800 – $145,600/yr",
+        "url": "https://www.adzuna.com/details/5989019475?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "SAP BTP Identity & Access (IAS) Consultant",
@@ -28,7 +28,7 @@
         "location": "Englewood Cliffs, Bergen County",
         "posted": "Dec 2, 2026",
         "pay": "$95,296/yr",
-        "url": "https://www.adzuna.com/land/ad/5986300017?se=JO3N9Rrv8RGaGvP5lHOr5Q&utm_medium=api&utm_source=2df33c66&v=75AFD7CEBE7C8ED7B7368F3D0F20DF1E833DDB7D"
+        "url": "https://www.adzuna.com/land/ad/5986300017?se=BoBqUhrw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=2df33c66&v=75AFD7CEBE7C8ED7B7368F3D0F20DF1E833DDB7D"
       },
       {
         "title": "SAP Security Developer",
@@ -60,15 +60,15 @@
         "location": "Dearborn, Wayne County",
         "posted": "Nov 28, 2026",
         "pay": "$110,795/yr",
-        "url": "https://www.adzuna.com/land/ad/5981814991?se=MPO29Rrv8RGhaJhTdEd2lg&utm_medium=api&utm_source=2df33c66&v=58B0E21EB235A1F53C92537274328B10DF546CAB"
+        "url": "https://www.adzuna.com/land/ad/5981814991?se=0CBQUhrw8RGMQKkilz8lyA&utm_medium=api&utm_source=2df33c66&v=58B0E21EB235A1F53C92537274328B10DF546CAB"
       },
       {
-        "title": "SAP Security Engineer, Ford Energy",
-        "company": "Ford Motor",
-        "location": "Dearborn, Wayne County",
-        "posted": "Nov 27, 2026",
-        "pay": "$99,100 – $166,200/yr",
-        "url": "https://www.adzuna.com/details/5980815069?utm_medium=api&utm_source=2df33c66"
+        "title": "SAP SECURITY GRC",
+        "company": "Inherent Technologies",
+        "location": "Holy, Santa Clara County",
+        "posted": "Nov 25, 2026",
+        "pay": "$120,080/yr",
+        "url": "https://www.adzuna.com/details/5979037830?utm_medium=api&utm_source=2df33c66"
       }
     ],
     "United Kingdom": [
@@ -79,14 +79,6 @@
         "posted": "Nov 27, 2026",
         "pay": "$49,070 – $91,130/yr",
         "url": "https://www.adzuna.co.uk/jobs/details/5980557876?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "Business Process Architect - SAP GRC Lead (Active SC Clearance)",
-        "company": "Randstad Technologies",
-        "location": "Reading, Berkshire",
-        "posted": "Nov 25, 2026",
-        "pay": "$130,000 – $143,000/yr",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978645338?se=2BUt9hrv8RGL3aXB4dJo_g&utm_medium=api&utm_source=2df33c66&v=8547A6D9C6EB0EF5D86C7F8158F95A6931D61D07"
       },
       {
         "title": "SAP Application Security Consultant (GRC)",
@@ -103,6 +95,14 @@
         "posted": "Nov 25, 2026",
         "pay": "$91,700 – $178,700/yr",
         "url": "https://www.adzuna.co.uk/jobs/details/5978574473?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "Business Process Architect - SAP GRC Lead (Active SC Clearance)",
+        "company": "Randstad Technologies Recruitment",
+        "location": "Englefield, Reading",
+        "posted": "Nov 25, 2026",
+        "pay": "$130,000 – $143,000/yr",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978498997?se=btLSUhrw8RGXQbu6L4orWw&utm_medium=api&utm_source=2df33c66&v=A24CB28BC819265698416CA791A3D928633F4E5F"
       },
       {
         "title": "Global CoE Specialist – SAP Access Management",
@@ -139,6 +139,14 @@
     ],
     "India (Hyderabad)": [
       {
+        "title": "SAP S/4 Security & GRC AC - Manager",
+        "company": "Deloitte",
+        "location": "Hyderabad, Telangana",
+        "posted": "Dec 4, 2026",
+        "pay": "",
+        "url": "https://www.adzuna.in/details/5988530871?utm_medium=api&utm_source=2df33c66"
+      },
+      {
         "title": "Associate Lead Consultant - SAP GRC Job",
         "company": "YASH Technologies",
         "location": "Hyderabad, Telangana",
@@ -171,14 +179,6 @@
         "url": "https://www.adzuna.in/details/5960293922?utm_medium=api&utm_source=2df33c66"
       },
       {
-        "title": "Manager - SAP",
-        "company": "Costco",
-        "location": "Hyderabad, Telangana",
-        "posted": "Oct 21, 2026",
-        "pay": "",
-        "url": "https://www.adzuna.in/details/5936310063?utm_medium=api&utm_source=2df33c66"
-      },
-      {
         "title": "SOX ITGC Controls & SOX Key Reports",
         "company": "Amgen",
         "location": "Hyderabad, Telangana",
@@ -201,24 +201,6 @@
         "posted": "Oct 16, 2026",
         "pay": "",
         "url": "https://www.adzuna.in/details/5930884333?utm_medium=api&utm_source=2df33c66"
-      }
-    ],
-    "Remote / Global": [
-      {
-        "title": "Logistics Analyst",
-        "company": "Vultr",
-        "location": "Remote",
-        "posted": "Nov 28, 2026",
-        "pay": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240"
-      },
-      {
-        "title": "Lead Product Manager, Financial Institutions",
-        "company": "TRM Labs",
-        "location": "Remote",
-        "posted": "Nov 28, 2026",
-        "pay": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235"
       }
     ],
     "United Arab Emirates": [
