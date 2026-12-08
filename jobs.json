@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:23:10.901Z",
+  "generatedAt": "2026-12-08T22:15:51.396Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
@@ -7,12 +7,28 @@
   "regions": {
     "United States": [
       {
+        "title": "SAP GRC  BTP Consultant",
+        "company": "Magnum Opus IT Inc.",
+        "location": "US",
+        "posted": "Dec 8, 2026",
+        "pay": "$102,188/yr",
+        "url": "https://www.adzuna.com/land/ad/5994891662?se=HOHk61Tz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=2df33c66&v=30B26480CD147A89B81A93BBF50B579C0BFE71D1"
+      },
+      {
+        "title": "SAP Security Consultant",
+        "company": "Shrive Technologies LLC",
+        "location": "Texas, US",
+        "posted": "Dec 7, 2026",
+        "pay": "$145,600/yr",
+        "url": "https://www.adzuna.com/details/5994066197?utm_medium=api&utm_source=2df33c66"
+      },
+      {
         "title": "SAP Security Consultant",
         "company": "Shrive Technologies LLC",
         "location": "US",
         "posted": "Dec 7, 2026",
         "pay": "$139,594/yr",
-        "url": "https://www.adzuna.com/details/5993591651?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.com/land/ad/5993591651?se=AL4e7FTz8RGDc8eY4TavbQ&utm_medium=api&utm_source=2df33c66&v=07BC021FD28E982D3E1C21141FE01AD7CFFE155D"
       },
       {
         "title": "SAP GRC / SAP Identity Management Consultant",
@@ -20,7 +36,7 @@
         "location": "US",
         "posted": "Dec 7, 2026",
         "pay": "$110,876/yr",
-        "url": "https://www.adzuna.com/details/5993507005?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.com/land/ad/5993507005?se=AL4e7FTz8RGDc8eY4TavbQ&utm_medium=api&utm_source=2df33c66&v=1008E4319740165C1017B36F1F772829355A7815"
       },
       {
         "title": "Senior SAP Security GRC Consultant",
@@ -28,7 +44,15 @@
         "location": "San Diego, San Diego County",
         "posted": "Dec 4, 2026",
         "pay": "$115,432/yr",
-        "url": "https://www.adzuna.com/details/5989980753?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.com/land/ad/5989980753?se=gt7M61Tz8RGDc8eY4TavbQ&utm_medium=api&utm_source=2df33c66&v=1A31A95A0B80B828832B9B3041FE134864B67CEF"
+      },
+      {
+        "title": "Senior SAP Security GRC Consultant",
+        "company": "Rayven IT Solutions",
+        "location": "San Diego, San Diego County",
+        "posted": "Dec 4, 2026",
+        "pay": "$115,432/yr",
+        "url": "https://www.adzuna.com/land/ad/5989980753?se=4sUM7FTz8RGwSdti9t16xA&utm_medium=api&utm_source=2df33c66&v=1A31A95A0B80B828832B9B3041FE134864B67CEF"
       },
       {
         "title": "Senior SAP Security Lead – S/4HANA & GRC",
@@ -36,42 +60,26 @@
         "location": "Mount Rainier, Prince George's County",
         "posted": "Dec 4, 2026",
         "pay": "$104,165/yr",
-        "url": "https://www.adzuna.com/details/5989975934?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.com/land/ad/5989975934?se=HOHk61Tz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=2df33c66&v=A297B193677AD651F56886FDD504E0DC1679A168"
       },
       {
-        "title": "SAP SECURITY GRC",
-        "company": "Nityo Infotech Corporation",
-        "location": "US",
+        "title": "Senior SAP Security Lead – S/4HANA & GRC",
+        "company": "TechSpace Solutions Inc.",
+        "location": "Mount Rainier, Prince George's County",
         "posted": "Dec 4, 2026",
-        "pay": "$102,492/yr",
-        "url": "https://www.adzuna.com/details/5989975919?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP SECURITY GRC",
-        "company": "Mega Cloud Lab",
-        "location": "US",
-        "posted": "Dec 3, 2026",
-        "pay": "$124,800 – $145,600/yr",
-        "url": "https://www.adzuna.com/details/5989019475?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP BTP Identity & Access (IAS) Consultant",
-        "company": "Stellent IT LLC",
-        "location": "US",
-        "posted": "Dec 2, 2026",
-        "pay": "$85,781/yr",
-        "url": "https://www.adzuna.com/details/5987222040?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP S4 Security and Audit Lead",
-        "company": "Insight Global",
-        "location": "Englewood Cliffs, Bergen County",
-        "posted": "Dec 2, 2026",
-        "pay": "$95,296/yr",
-        "url": "https://www.adzuna.com/land/ad/5986300017?se=GDj2ip3y8RGr6vtK5dTfGQ&utm_medium=api&utm_source=2df33c66&v=75AFD7CEBE7C8ED7B7368F3D0F20DF1E833DDB7D"
+        "pay": "$104,165/yr",
+        "url": "https://www.adzuna.com/land/ad/5989975934?se=Oko_7FTz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=2df33c66&v=A297B193677AD651F56886FDD504E0DC1679A168"
       }
     ],
     "United Kingdom": [
+      {
+        "title": "SAP Security Consultant",
+        "company": "Infinity Quest UK",
+        "location": "UK",
+        "posted": "Dec 8, 2026",
+        "pay": "$89,045/yr",
+        "url": "https://www.adzuna.co.uk/jobs/details/5994907386?utm_medium=api&utm_source=2df33c66"
+      },
       {
         "title": "Digital Finance Compliance Manager",
         "company": "Novartis",
@@ -102,15 +110,7 @@
         "location": "Englefield, Reading",
         "posted": "Nov 25, 2026",
         "pay": "$130,000 – $143,000/yr",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978498997?se=lCJni53y8RG80qc1QEbwvA&utm_medium=api&utm_source=2df33c66&v=A24CB28BC819265698416CA791A3D928633F4E5F"
-      },
-      {
-        "title": "Global CoE Specialist – SAP Access Management",
-        "company": "Lonza",
-        "location": "Manchester, Greater Manchester",
-        "posted": "Nov 19, 2026",
-        "pay": "$57,641/yr",
-        "url": "https://www.adzuna.co.uk/jobs/details/5971454989?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978498997?se=GKFz7FTz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=2df33c66&v=A24CB28BC819265698416CA791A3D928633F4E5F"
       },
       {
         "title": "SAP_GRC_Senior",
@@ -139,20 +139,20 @@
     ],
     "India (Hyderabad)": [
       {
+        "title": "SAP HANA Security Consultant",
+        "company": "Welocity.ai",
+        "location": "Hyderabad, Telangana",
+        "posted": "Dec 9, 2026",
+        "pay": "",
+        "url": "https://www.adzuna.in/details/5994949105?utm_medium=api&utm_source=2df33c66"
+      },
+      {
         "title": "SAP S/4 Security & GRC AC - Manager",
         "company": "Deloitte",
         "location": "Hyderabad, Telangana",
         "posted": "Dec 4, 2026",
         "pay": "",
         "url": "https://www.adzuna.in/details/5988530871?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "Associate Lead Consultant - SAP GRC Job",
-        "company": "YASH Technologies",
-        "location": "Hyderabad, Telangana",
-        "posted": "Dec 1, 2026",
-        "pay": "",
-        "url": "https://www.adzuna.in/details/5984617348?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "Segregation of Duties Lead",
@@ -201,6 +201,24 @@
         "posted": "Oct 16, 2026",
         "pay": "",
         "url": "https://www.adzuna.in/details/5930884333?utm_medium=api&utm_source=2df33c66"
+      }
+    ],
+    "Remote / Global": [
+      {
+        "title": "Staff Integration Engineer",
+        "company": "ÅURA",
+        "location": "Remote",
+        "posted": "Dec 7, 2026",
+        "pay": "",
+        "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685"
+      },
+      {
+        "title": "Senior Integration Engineer",
+        "company": "ÅURA",
+        "location": "Remote",
+        "posted": "Dec 7, 2026",
+        "pay": "",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684"
       }
     ],
     "United Arab Emirates": [
