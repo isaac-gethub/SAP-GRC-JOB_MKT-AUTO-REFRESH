@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:06:43.863Z",
+  "generatedAt": "2026-12-08T00:23:10.901Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
@@ -7,20 +7,20 @@
   "regions": {
     "United States": [
       {
-        "title": "SAP Security Analyst",
-        "company": "Cargill",
-        "location": "Northlake, DeKalb County",
-        "posted": "Dec 6, 2026",
-        "pay": "$96,000 – $112,000/yr",
-        "url": "https://www.adzuna.com/land/ad/5992638466?se=Okb0Kqjx8RGIcuhQ5mYYug&utm_medium=api&utm_source=2df33c66&v=D4A9DC8C6EBD3B64E678EC43942FD0F3FE0BA48C"
+        "title": "SAP Security Consultant",
+        "company": "Shrive Technologies LLC",
+        "location": "US",
+        "posted": "Dec 7, 2026",
+        "pay": "$139,594/yr",
+        "url": "https://www.adzuna.com/details/5993591651?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "SAP GRC / SAP Identity Management Consultant",
         "company": "Codeforce 360",
         "location": "US",
-        "posted": "Dec 4, 2026",
+        "posted": "Dec 7, 2026",
         "pay": "$110,876/yr",
-        "url": "https://www.adzuna.com/details/5990019995?utm_medium=api&utm_source=2df33c66"
+        "url": "https://www.adzuna.com/details/5993507005?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "Senior SAP Security GRC Consultant",
@@ -29,22 +29,6 @@
         "posted": "Dec 4, 2026",
         "pay": "$115,432/yr",
         "url": "https://www.adzuna.com/details/5989980753?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP GRC and Security Lead Architect Remote Location",
-        "company": "Sierra Business Solution LLC",
-        "location": "US",
-        "posted": "Dec 4, 2026",
-        "pay": "$133,430/yr",
-        "url": "https://www.adzuna.com/details/5989979597?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "SAP BTP Identity Authentication Service (IAS) Consultant .",
-        "company": "3S Business Corporation Inc.",
-        "location": "US",
-        "posted": "Dec 4, 2026",
-        "pay": "$92,776/yr",
-        "url": "https://www.adzuna.com/details/5989977511?utm_medium=api&utm_source=2df33c66"
       },
       {
         "title": "Senior SAP Security Lead – S/4HANA & GRC",
@@ -64,11 +48,27 @@
       },
       {
         "title": "SAP SECURITY GRC",
-        "company": "Aroha Technologies",
-        "location": "California, US",
-        "posted": "Dec 4, 2026",
-        "pay": "$107,083/yr",
-        "url": "https://www.adzuna.com/details/5989969760?utm_medium=api&utm_source=2df33c66"
+        "company": "Mega Cloud Lab",
+        "location": "US",
+        "posted": "Dec 3, 2026",
+        "pay": "$124,800 – $145,600/yr",
+        "url": "https://www.adzuna.com/details/5989019475?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "SAP BTP Identity & Access (IAS) Consultant",
+        "company": "Stellent IT LLC",
+        "location": "US",
+        "posted": "Dec 2, 2026",
+        "pay": "$85,781/yr",
+        "url": "https://www.adzuna.com/details/5987222040?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "SAP S4 Security and Audit Lead",
+        "company": "Insight Global",
+        "location": "Englewood Cliffs, Bergen County",
+        "posted": "Dec 2, 2026",
+        "pay": "$95,296/yr",
+        "url": "https://www.adzuna.com/land/ad/5986300017?se=GDj2ip3y8RGr6vtK5dTfGQ&utm_medium=api&utm_source=2df33c66&v=75AFD7CEBE7C8ED7B7368F3D0F20DF1E833DDB7D"
       }
     ],
     "United Kingdom": [
@@ -79,14 +79,6 @@
         "posted": "Nov 27, 2026",
         "pay": "$49,070 – $91,130/yr",
         "url": "https://www.adzuna.co.uk/jobs/details/5980557876?utm_medium=api&utm_source=2df33c66"
-      },
-      {
-        "title": "Business Process Architect - SAP GRC Lead (Active SC Clearance)",
-        "company": "Randstad Technologies",
-        "location": "Reading, Berkshire",
-        "posted": "Nov 25, 2026",
-        "pay": "$130,000 – $143,000/yr",
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978645338?se=vN3jK6jx8RGd66TepZIIPg&utm_medium=api&utm_source=2df33c66&v=8547A6D9C6EB0EF5D86C7F8158F95A6931D61D07"
       },
       {
         "title": "SAP Application Security Consultant (GRC)",
@@ -103,6 +95,14 @@
         "posted": "Nov 25, 2026",
         "pay": "$91,700 – $178,700/yr",
         "url": "https://www.adzuna.co.uk/jobs/details/5978574473?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "Business Process Architect - SAP GRC Lead (Active SC Clearance)",
+        "company": "Randstad Technologies Recruitment",
+        "location": "Englefield, Reading",
+        "posted": "Nov 25, 2026",
+        "pay": "$130,000 – $143,000/yr",
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978498997?se=lCJni53y8RG80qc1QEbwvA&utm_medium=api&utm_source=2df33c66&v=A24CB28BC819265698416CA791A3D928633F4E5F"
       },
       {
         "title": "Global CoE Specialist – SAP Access Management",
