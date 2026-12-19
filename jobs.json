@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:39:20.951Z",
+  "generatedAt": "2026-12-19T15:44:22.780Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
@@ -7,28 +7,28 @@
   "regions": {
     "United States": [
       {
+        "title": "SAP GRC / SAP Identity Management Consultant",
+        "company": "Codeforce 360",
+        "location": "US",
+        "posted": "Dec 18, 2026",
+        "pay": "$110,876/yr",
+        "url": "https://www.adzuna.com/land/ad/6010063134?se=srDrDcP78RG9ZMBIBuYzdA&utm_medium=api&utm_source=2df33c66&v=658D5CF691F8CFF401C64828F73AC41B086BA3C3"
+      },
+      {
+        "title": "SAP GRC / SAP Identity Management Consultant",
+        "company": "Codeforce 360",
+        "location": "US",
+        "posted": "Dec 18, 2026",
+        "pay": "$110,876/yr",
+        "url": "https://www.adzuna.com/land/ad/6010063134?se=VHI8DsP78RGfLuwQO5t2CQ&utm_medium=api&utm_source=2df33c66&v=658D5CF691F8CFF401C64828F73AC41B086BA3C3"
+      },
+      {
         "title": "SAP GRC Security - Senior Application Consultant",
         "company": "Capgemini America, Inc.",
         "location": "Illinois, US",
         "posted": "Dec 17, 2026",
         "pay": "$108,608/yr",
-        "url": "https://www.adzuna.com/land/ad/6008466997?se=8pWhkAH78RGSWd41LXQHOA&utm_medium=api&utm_source=2df33c66&v=28A89499EF421E5B4F78BE2C75FDC629FA14642A"
-      },
-      {
-        "title": "SAP GRC / SAP Identity Management Consultant",
-        "company": "Codeforce 360",
-        "location": "US",
-        "posted": "Dec 15, 2026",
-        "pay": "$110,876/yr",
-        "url": "https://www.adzuna.com/land/ad/6005333400?se=JnLckAH78RGSWd41LXQHOA&utm_medium=api&utm_source=2df33c66&v=FAADD2357C64D5F2E050EE77A3BCF1B562197623"
-      },
-      {
-        "title": "SAP GRC / SAP Identity Management Consultant",
-        "company": "Codeforce 360",
-        "location": "US",
-        "posted": "Dec 15, 2026",
-        "pay": "$110,876/yr",
-        "url": "https://www.adzuna.com/land/ad/6005333400?se=7GxDkQH78RGSWd41LXQHOA&utm_medium=api&utm_source=2df33c66&v=FAADD2357C64D5F2E050EE77A3BCF1B562197623"
+        "url": "https://www.adzuna.com/land/ad/6008466997?se=nm6_DcP78RGDYYfaVJH30w&utm_medium=api&utm_source=2df33c66&v=28A89499EF421E5B4F78BE2C75FDC629FA14642A"
       },
       {
         "title": "SAP Security Leader/Architect",
@@ -52,7 +52,7 @@
         "location": "Princeton, Mercer County",
         "posted": "Dec 9, 2026",
         "pay": "$206,187/yr",
-        "url": "https://www.adzuna.com/land/ad/5996067766?se=juMgkQH78RGoC813rKIWTA&utm_medium=api&utm_source=2df33c66&v=6B30675A8AEC15D02FDE3B3CCA89E1A78DD90ECB"
+        "url": "https://www.adzuna.com/land/ad/5996067766?se=zIEjDsP78RGDYYfaVJH30w&utm_medium=api&utm_source=2df33c66&v=6B30675A8AEC15D02FDE3B3CCA89E1A78DD90ECB"
       },
       {
         "title": "Senior Manager, SAP Security/GRC Lead",
@@ -60,7 +60,7 @@
         "location": "Princeton, Mercer County",
         "posted": "Dec 9, 2026",
         "pay": "$206,187/yr",
-        "url": "https://www.adzuna.com/land/ad/5996067766?se=7GxDkQH78RGSWd41LXQHOA&utm_medium=api&utm_source=2df33c66&v=6B30675A8AEC15D02FDE3B3CCA89E1A78DD90ECB"
+        "url": "https://www.adzuna.com/land/ad/5996067766?se=VHI8DsP78RGfLuwQO5t2CQ&utm_medium=api&utm_source=2df33c66&v=6B30675A8AEC15D02FDE3B3CCA89E1A78DD90ECB"
       },
       {
         "title": "SAP GRC  BTP Consultant",
@@ -68,7 +68,7 @@
         "location": "US",
         "posted": "Dec 8, 2026",
         "pay": "$102,188/yr",
-        "url": "https://www.adzuna.com/land/ad/5994891662?se=JnLckAH78RGSWd41LXQHOA&utm_medium=api&utm_source=2df33c66&v=30B26480CD147A89B81A93BBF50B579C0BFE71D1"
+        "url": "https://www.adzuna.com/land/ad/5994891662?se=srDrDcP78RG9ZMBIBuYzdA&utm_medium=api&utm_source=2df33c66&v=30B26480CD147A89B81A93BBF50B579C0BFE71D1"
       }
     ],
     "United Kingdom": [
@@ -204,6 +204,14 @@
       }
     ],
     "Remote / Global": [
+      {
+        "title": "Developer Relations Manager - WDK",
+        "company": "Tether Operations Limited",
+        "location": "Remote",
+        "posted": "Dec 18, 2026",
+        "pay": "",
+        "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
+      },
       {
         "title": "Applied Protocol Cryptographer (100% remote)",
         "company": "Tether Operations Limited",
