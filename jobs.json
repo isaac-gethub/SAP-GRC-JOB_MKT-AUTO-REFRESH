@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:17:39.631Z",
+  "generatedAt": "2026-12-28T21:24:48.616Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
@@ -7,12 +7,20 @@
   "regions": {
     "United States": [
       {
+        "title": "SAP Security Administrator with DoD Secret Clearance",
+        "company": "VETS, Inc",
+        "location": "Scott Air Force Base, Saint Clair County",
+        "posted": "Dec 26, 2026",
+        "pay": "$131,556/yr",
+        "url": "https://www.adzuna.com/land/ad/6021996968?se=1NcfGgUD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=2df33c66&v=E38DC13797B72029E38908E2159FA21F4788CE74"
+      },
+      {
         "title": "SAP Process Control and Risk Management Specialist",
         "company": "CACI",
         "location": "Scott Air Force Base, Saint Clair County",
         "posted": "Dec 24, 2026",
         "pay": "$90,300 – $189,600/yr",
-        "url": "https://www.adzuna.com/land/ad/6019855771?se=ViMsaRkC8hG9T98GgRMdPQ&utm_medium=api&utm_source=2df33c66&v=9DE90D713ABABD334DB73FC58843FA22D2DBEE66"
+        "url": "https://www.adzuna.com/land/ad/6019855771?se=8JA7GgUD8hGpV4Cz6beofg&utm_medium=api&utm_source=2df33c66&v=9DE90D713ABABD334DB73FC58843FA22D2DBEE66"
       },
       {
         "title": "SAP Support",
@@ -20,7 +28,7 @@
         "location": "US",
         "posted": "Dec 23, 2026",
         "pay": "$66,913/yr",
-        "url": "https://www.adzuna.com/land/ad/6018744563?se=TMEVaRkC8hGZYdK6z4Ms1g&utm_medium=api&utm_source=2df33c66&v=3699D84A271E980239C368B87FAB9958C2F218A2"
+        "url": "https://www.adzuna.com/land/ad/6018744563?se=1NcfGgUD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=2df33c66&v=3699D84A271E980239C368B87FAB9958C2F218A2"
       },
       {
         "title": "SAP Platform Security Manager",
@@ -36,7 +44,7 @@
         "location": "Parsippany Troy Hills, Morris County",
         "posted": "Dec 22, 2026",
         "pay": "$111,427/yr",
-        "url": "https://www.adzuna.com/land/ad/6017377832?se=LDL3aBkC8hGaa5boaxxBEg&utm_medium=api&utm_source=2df33c66&v=735E9C91AD0290B167DAFADA4345DA2F640F450F"
+        "url": "https://www.adzuna.com/land/ad/6017377832?se=aNbnGQUD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=2df33c66&v=735E9C91AD0290B167DAFADA4345DA2F640F450F"
       },
       {
         "title": "SAP S/4HANA GRC Security Consultant",
@@ -44,23 +52,7 @@
         "location": "Parsippany Troy Hills, Morris County",
         "posted": "Dec 22, 2026",
         "pay": "$111,427/yr",
-        "url": "https://www.adzuna.com/land/ad/6017377832?se=TMEVaRkC8hGZYdK6z4Ms1g&utm_medium=api&utm_source=2df33c66&v=735E9C91AD0290B167DAFADA4345DA2F640F450F"
-      },
-      {
-        "title": "SAP GRC / SAP Identity Management Consultant",
-        "company": "Codeforce 360",
-        "location": "US",
-        "posted": "Dec 18, 2026",
-        "pay": "$110,876/yr",
-        "url": "https://www.adzuna.com/land/ad/6010063134?se=TMEVaRkC8hGZYdK6z4Ms1g&utm_medium=api&utm_source=2df33c66&v=658D5CF691F8CFF401C64828F73AC41B086BA3C3"
-      },
-      {
-        "title": "SAP GRC / SAP Identity Management Consultant",
-        "company": "Codeforce 360",
-        "location": "US",
-        "posted": "Dec 18, 2026",
-        "pay": "$110,876/yr",
-        "url": "https://www.adzuna.com/land/ad/6010063134?se=XidmaRkC8hG9T98GgRMdPQ&utm_medium=api&utm_source=2df33c66&v=658D5CF691F8CFF401C64828F73AC41B086BA3C3"
+        "url": "https://www.adzuna.com/land/ad/6017377832?se=1NcfGgUD8hGZYdK6z4Ms1g&utm_medium=api&utm_source=2df33c66&v=735E9C91AD0290B167DAFADA4345DA2F640F450F"
       },
       {
         "title": "Sr. SAP Security & GRC Administrator Consultant - Remote",
@@ -69,6 +61,14 @@
         "posted": "Dec 17, 2026",
         "pay": "$135,200 – $187,200/yr",
         "url": "https://www.adzuna.com/details/6008634033?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "Senior Systems Engineer SAP Security & GRC",
+        "company": "CLOUDSCOUTS SOFTWARE SOLUTIONS LLC",
+        "location": "Frisco, Collin County",
+        "posted": "Dec 13, 2026",
+        "pay": "$165,720/yr",
+        "url": "https://www.adzuna.com/details/6002815590?utm_medium=api&utm_source=2df33c66"
       }
     ],
     "United Kingdom": [
