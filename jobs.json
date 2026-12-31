@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:47:05.521Z",
+  "generatedAt": "2026-12-31T18:31:23.697Z",
   "sources": [
     "Adzuna (US, UK, India)",
     "RemoteOK"
@@ -20,31 +20,7 @@
         "location": "Scott Air Force Base, Saint Clair County",
         "posted": "Dec 24, 2026",
         "pay": "$90,300 – $189,600/yr",
-        "url": "https://www.adzuna.com/land/ad/6019855771?se=9BW-i5oE8hGRdehcR2n-aA&utm_medium=api&utm_source=2df33c66&v=9DE90D713ABABD334DB73FC58843FA22D2DBEE66"
-      },
-      {
-        "title": "SAP Support",
-        "company": "Georgia IT",
-        "location": "US",
-        "posted": "Dec 23, 2026",
-        "pay": "$66,913/yr",
-        "url": "https://www.adzuna.com/land/ad/6018744563?se=7JShi5oE8hGRdehcR2n-aA&utm_medium=api&utm_source=2df33c66&v=3699D84A271E980239C368B87FAB9958C2F218A2"
-      },
-      {
-        "title": "SAP S/4HANA GRC Security Consultant",
-        "company": "Avance Consulting",
-        "location": "Parsippany Troy Hills, Morris County",
-        "posted": "Dec 22, 2026",
-        "pay": "$111,427/yr",
-        "url": "https://www.adzuna.com/land/ad/6017377832?se=UFVzi5oE8hGRdehcR2n-aA&utm_medium=api&utm_source=2df33c66&v=735E9C91AD0290B167DAFADA4345DA2F640F450F"
-      },
-      {
-        "title": "SAP S/4HANA GRC Security Consultant",
-        "company": "Avance Consulting",
-        "location": "Parsippany Troy Hills, Morris County",
-        "posted": "Dec 22, 2026",
-        "pay": "$111,427/yr",
-        "url": "https://www.adzuna.com/land/ad/6017377832?se=7JShi5oE8hGRdehcR2n-aA&utm_medium=api&utm_source=2df33c66&v=735E9C91AD0290B167DAFADA4345DA2F640F450F"
+        "url": "https://www.adzuna.com/land/ad/6019855771?se=5sV_YEgF8hG9v_p9ITC3vQ&utm_medium=api&utm_source=2df33c66&v=9DE90D713ABABD334DB73FC58843FA22D2DBEE66"
       },
       {
         "title": "Sr. SAP Security & GRC Administrator Consultant - Remote",
@@ -55,6 +31,30 @@
         "url": "https://www.adzuna.com/details/6008634033?utm_medium=api&utm_source=2df33c66"
       },
       {
+        "title": "Senior Systems Engineer SAP Security & GRC",
+        "company": "CLOUDSCOUTS SOFTWARE SOLUTIONS LLC",
+        "location": "Frisco, Collin County",
+        "posted": "Dec 13, 2026",
+        "pay": "$165,720/yr",
+        "url": "https://www.adzuna.com/details/6002815590?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "SAP Security Architect, SAP ERP Team",
+        "company": "Amazon",
+        "location": "Bellevue, King County",
+        "posted": "Dec 11, 2026",
+        "pay": "$284,488/yr",
+        "url": "https://www.adzuna.com/details/5999748537?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "Senior Manager, SAP Security/GRC Lead",
+        "company": "Otsuka America Pharmaceutical Inc.",
+        "location": "Princeton, Mercer County",
+        "posted": "Dec 9, 2026",
+        "pay": "$206,187/yr",
+        "url": "https://www.adzuna.com/details/5996067766?utm_medium=api&utm_source=2df33c66"
+      },
+      {
         "title": "Senior Manager, SAP Security/GRC Lead",
         "company": "Otsuka",
         "location": "Princeton, Mercer County",
@@ -63,12 +63,12 @@
         "url": "https://www.adzuna.com/details/5995768869?utm_medium=api&utm_source=2df33c66"
       },
       {
-        "title": "Senior SAP Security GRC Consultant",
-        "company": "Rayven IT Solutions",
-        "location": "San Diego, San Diego County",
-        "posted": "Dec 4, 2026",
-        "pay": "$115,432/yr",
-        "url": "https://www.adzuna.com/land/ad/5989980753?se=UFVzi5oE8hGRdehcR2n-aA&utm_medium=api&utm_source=2df33c66&v=1A31A95A0B80B828832B9B3041FE134864B67CEF"
+        "title": "SAP SECURITY GRC",
+        "company": "Mega Cloud Lab",
+        "location": "US",
+        "posted": "Dec 3, 2026",
+        "pay": "$124,800 – $145,600/yr",
+        "url": "https://www.adzuna.com/details/5989019475?utm_medium=api&utm_source=2df33c66"
       }
     ],
     "United Kingdom": [
@@ -131,14 +131,6 @@
     ],
     "India (Hyderabad)": [
       {
-        "title": "Package Specialist-SAP GRC",
-        "company": "IBM",
-        "location": "Hyderabad, Telangana",
-        "posted": "Dec 26, 2026",
-        "pay": "",
-        "url": "https://www.adzuna.in/details/6021450308?utm_medium=api&utm_source=2df33c66"
-      },
-      {
         "title": "SAP GRC Security",
         "company": "PentaFour Group",
         "location": "Kyasaram, Hyderabad",
@@ -193,6 +185,24 @@
         "posted": "Jul 20, 2026",
         "pay": "",
         "url": "https://www.adzuna.in/details/5807489031?utm_medium=api&utm_source=2df33c66"
+      },
+      {
+        "title": "Analyst IM User Access Management",
+        "company": "Johnson & Johnson",
+        "location": "Hyderabad, Telangana",
+        "posted": "May 1, 2026",
+        "pay": "",
+        "url": "https://www.adzuna.in/details/5714817657?utm_medium=api&utm_source=2df33c66"
+      }
+    ],
+    "Remote / Global": [
+      {
+        "title": "Senior COBOL Programmer, zOS Mainframe",
+        "company": "Unisys",
+        "location": "Remote",
+        "posted": "Dec 30, 2026",
+        "pay": "",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594"
       }
     ],
     "United Arab Emirates": [
